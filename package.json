@@ -1,0 +1,1 @@
+{"bin":{"md-toc":"bin/md-toc.js"},"description":"Markdown table-of-contents generator CLI — GitHub-compatible anchors, zero dependencies","engines":{"node":">=18"},"exports":{".":"./lib/toc.js"},"keywords":["markdown","toc","table-of-contents","cli"],"license":"MIT","name":"md-toc","scripts":{"test":"node --test test/"},"type":"module","version":"1.0.0"}
